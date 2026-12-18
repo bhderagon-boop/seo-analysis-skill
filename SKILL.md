@@ -1,4 +1,4 @@
----
+----
 name: seo-analysis
 description: SEO and web/mobile audit workflows : website audits, single-page audits, technical SEO, content quality, E-E-A-T, AI search/GEO readiness, schema, XML sitemaps, image optimization, hreflang, competitor comparison pages, programmatic SEO, and SEO strategy. Foundation skill : Nina will build on top of it as audits come up. Trigger when Nina mentions auditing a website, landing page, app landing page, app store listing, or competitor site; planning SEO work; reviewing content for search or AI-citation readiness; generating schema or sitemaps; or asking for a "web audit", "mobile audit", "competitor audit", or "SEO audit". Does NOT cover UX/UI heuristic evaluation, usability testing, or in-product user-flow audits : those are a separate discipline.
 ---
